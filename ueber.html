@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Über Sophia · BY SOPHIA · München-Laim</title>
+<!-- BOZZA / ENTWURF — 2026-07-20 — nicht veröffentlicht. Nome studio: const STUDIO_NAME in fondo. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0a08;--bg2:#131009;--card:rgba(26,21,14,.72);--line:rgba(206,166,95,.25);
+--gold:#cea65f;--gold-soft:#e6c88c;--txt:#f0e8d8;--muted:#ab9d83;--radius:20px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Jost',system-ui,sans-serif;font-weight:300;line-height:1.66;-webkit-font-smoothing:antialiased;padding-top:64px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.12}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:64px 0}
+.kicker{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.hr{width:56px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:16px 0}
+.h2{font-size:clamp(1.9rem,6.5vw,2.8rem)}
+.lead{color:var(--muted);max-width:580px}
+a{color:var(--gold-soft)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(12,10,8,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1080px;margin:0 auto;padding:0 18px;height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt)}
+.brand svg{width:34px;height:34px}
+.brand span{font-family:'Cormorant Garamond',serif;font-size:1.15rem;letter-spacing:.16em}
+.menu{display:flex;gap:26px;align-items:center}
+.menu a{color:var(--muted);text-decoration:none;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;transition:color .3s}
+.menu a:hover,.menu a.act{color:var(--gold-soft)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:9px 11px;cursor:pointer}
+.burger div{width:20px;height:1.5px;background:var(--gold);margin:4px 0}
+@media(max-width:760px){
+  .burger{display:block}
+  .menu{position:fixed;top:64px;left:0;right:0;background:rgba(12,10,8,.97);flex-direction:column;gap:0;padding:0;display:none;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .menu a{width:100%;text-align:center;padding:16px 0;border-top:1px solid var(--line);font-size:.85rem}
+}
+.cta{display:inline-block;margin-top:30px;padding:15px 42px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-soft);text-decoration:none;font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;background:rgba(12,10,8,.35);transition:all .3s}
+.cta:hover{background:var(--gold);color:#171208}
+.phero{padding:70px 0 10px;text-align:left}
+.grid{display:grid;gap:16px}
+.c4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;transition:transform .35s,border-color .35s}
+a.card{text-decoration:none;color:var(--txt);display:block}
+.card:hover{transform:translateY(-4px);border-color:rgba(206,166,95,.55)}
+.card h3{font-size:1.45rem;margin-bottom:8px;color:var(--gold-soft)}
+.card p{font-size:.93rem;color:var(--muted)}
+.split{display:grid;gap:32px;align-items:center}
+@media(min-width:820px){.split{grid-template-columns:.9fr 1.1fr}}
+.photo-ph{aspect-ratio:4/5;border-radius:var(--radius);border:1px dashed rgba(206,166,95,.5);background:radial-gradient(70% 60% at 50% 32%,rgba(206,166,95,.12),transparent 70%),var(--bg2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;color:var(--muted)}
+.photo-ph small{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase}
+.chip{display:inline-block;margin:6px 6px 0 0;padding:6px 14px;border:1px dashed var(--gold);border-radius:999px;font-size:.74rem;letter-spacing:.14em;color:var(--gold-soft)}
+.steps{counter-reset:step;display:grid;gap:14px}
+.step{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--gold);line-height:1}
+.step h3{font-size:1.2rem;margin-bottom:4px}
+.step p{font-size:.92rem;color:var(--muted)}
+.kv{display:grid;gap:12px;font-size:.96rem}
+.kv b{font-weight:400;color:var(--gold-soft)}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:1.22rem;color:var(--gold-soft);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--gold)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;font-size:.93rem;color:var(--muted)}
+.strip{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;padding:54px 0}
+.strip h2{font-size:clamp(1.6rem,5vw,2.2rem)}
+.strip p{color:var(--muted);margin-top:8px}
+footer{border-top:1px solid var(--line);padding:36px 0 110px;text-align:center;color:var(--muted);font-size:.78rem}
+footer .fl{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+footer .fl a{color:var(--muted);text-decoration:none;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+footer .fl a:hover{color:var(--gold-soft)}
+.draft{display:inline-block;margin-bottom:12px;padding:5px 16px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:.64rem;letter-spacing:.26em;text-transform:uppercase}
+.imgnote{font-size:.7rem;color:var(--muted);margin-top:10px;opacity:.8}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-in">
+  <a class="brand" href="index.html"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="55" stroke="#cea65f" stroke-width="2"/><path d="M74 44c-2.6-5.4-8-8.6-14-8.6-7.2 0-12.4 4.6-12.4 10.8 0 14.4 27.6 8.6 27.6 23.4 0 7.4-6.4 12-14.4 12-6.6 0-12.4-3.6-14.8-9.6" stroke="#e6c88c" stroke-width="3.4" stroke-linecap="round"/></svg><span data-name="studio">BY SOPHIA</span></a>
+  <button class="burger" aria-label="Menü" onclick="document.getElementById('m').classList.toggle('open')"><div></div><div></div><div></div></button>
+  <div class="menu" id="m"><a href="index.html" class="">Home</a><a href="leistungen.html" class="">Leistungen</a><a href="atmosphaere.html" class="">Atmosphäre</a><a href="ueber.html" class="act">Über Sophia</a><a href="kontakt.html" class="">Kontakt</a></div>
+</div></nav>
+
+<section class="phero"><div class="wrap reveal">
+  <p class="kicker">Über Sophia</p><h2 class="h2">Ihre Spezialistin für glatte Haut</h2><div class="hr"></div>
+</div></section>
+<section style="padding-top:16px"><div class="wrap split reveal">
+  <div class="photo-ph">
+    <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="24" r="11" stroke="#cea65f" stroke-width="1.4"/><path d="M12 54c2.5-10 10.5-15 20-15s17.5 5 20 15" stroke="#cea65f" stroke-width="1.4"/></svg>
+    <small>Foto von Sophia folgt</small><span class="chip">[MIT SOPHIA BESTÄTIGEN]</span>
+  </div>
+  <div>
+    <p class="lead">Sophia empfängt Sie in München-Laim zu privaten Behandlungen rund um Sugaring, Waxing und Pflege — persönlich, ruhig und immer im direkten Austausch 1:1.</p>
+    <p style="margin-top:14px"><span class="chip">Persönlicher Text folgt — [MIT SOPHIA BESTÄTIGEN]</span></p>
+  </div>
+</div></section>
+<section style="padding-top:30px"><div class="wrap reveal">
+  <p class="kicker">So läuft's ab</p><h2 class="h2">In drei Schritten zum Termin</h2><div class="hr"></div>
+  <div class="steps">
+    <div class="step"><div><h3>Nachricht schreiben</h3><p>Termine werden einfach per Nachricht vereinbart — schnell und unkompliziert.</p></div></div>
+    <div class="step"><div><h3>Termin abstimmen</h3><p>Wunschtermin und Behandlung werden persönlich mit Ihnen abgestimmt.</p></div></div>
+    <div class="step"><div><h3>Behandlung genießen</h3><p>Private Behandlung 1:1 in ruhiger Atmosphäre. Zahlung bequem in bar.</p></div></div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div class="fl"><a href="index.html" class="">Home</a><a href="leistungen.html" class="">Leistungen</a><a href="atmosphaere.html" class="">Atmosphäre</a><a href="ueber.html" class="act">Über Sophia</a><a href="kontakt.html" class="">Kontakt</a></div>
+    <span class="draft">Entwurf · Bozza — nicht veröffentlicht</span>
+    <p>© <span data-name="studio">BY SOPHIA</span> · Sugaring &amp; Waxing · München-Laim</p>
+  </div>
+</footer>
+<script>
+const STUDIO_NAME="BY SOPHIA";
+document.querySelectorAll('[data-name="studio"]').forEach(el=>{el.textContent=STUDIO_NAME});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('m').classList.remove('open')));
+</script>
+</body>
+</html>
